@@ -95,8 +95,8 @@
                 <a class="footer-more" href="{{ route('page', $about->slug) }}">More about us <x-glyph name="arrow" :size="17" /></a>
             @endif
             <p class="social">
-                @foreach(['facebook_url' => 'Facebook', 'instagram_url' => 'Instagram', 'youtube_url' => 'YouTube'] as $key => $label)
-                    @if($url = \App\Models\Setting::get($key))<a href="{{ $url }}" rel="noopener" target="_blank">{{ $label }}</a>@endif
+                @foreach(['facebook_url' => ['Facebook', 'facebook'], 'instagram_url' => ['Instagram', 'instagram'], 'youtube_url' => ['YouTube', 'youtube']] as $key => [$label, $icon])
+                    @if($url = \App\Models\Setting::get($key))<a href="{{ $url }}" rel="noopener" target="_blank" aria-label="{{ $label }}" title="{{ $label }}"><x-glyph :name="$icon" :size="22" /></a>@endif
                 @endforeach
             </p>
         </div>

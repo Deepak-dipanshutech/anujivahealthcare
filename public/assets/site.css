@@ -918,7 +918,8 @@ main[aria-busy="true"] .cart-page { opacity: .6; pointer-events: none; }
 .footer .row a:hover { color: var(--gold); }
 .social { display: flex; flex-wrap: wrap; gap: 10px; }
 .social:not(:empty) { margin-top: 20px !important; }
-.social a { padding: 6px 16px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 999px; transition: background-color var(--t), color var(--t); }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 50%; transition: background-color var(--t), color var(--t), transform var(--t); }
+.social a:hover { transform: translateY(-2px); }
 .social a:hover { background: var(--gold); color: var(--green-3); }
 .footer .copy { border-top: 1px solid rgba(255, 255, 255, .1); padding: 22px 16px; text-align: center; font-size: .84rem; }
 body:has(.sticky-buy:not([hidden])) .footer .copy { padding-bottom: 96px; }

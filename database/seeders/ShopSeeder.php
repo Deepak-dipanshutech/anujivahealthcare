@@ -149,8 +149,8 @@ class ShopSeeder extends Seeder
             'prepaid_discount_percent' => '0',
             'whatsapp_number' => '919821547888',
             'footer_disclaimer' => 'The information on this website is not a substitute for advice from your doctor or a qualified healthcare professional. Our products are not intended to diagnose, treat, cure or prevent any disease. Results may vary from person to person.',
-            'facebook_url' => '',
-            'instagram_url' => '',
+            'facebook_url' => 'https://www.facebook.com/profile.php?id=61566283690315',
+            'instagram_url' => 'https://www.instagram.com/anujivahealthcare/?hl=en',
             'youtube_url' => '',
         ];
         foreach ($defaults as $key => $value) {
